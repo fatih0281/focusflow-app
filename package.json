@@ -1,0 +1,16 @@
+{
+  "name": "focusflow",
+  "version": "1.0.0",
+  "description": "FocusFlow Study Tracker Mobile App",
+  "main": "app.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
